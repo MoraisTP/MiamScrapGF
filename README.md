@@ -1,4 +1,4 @@
-# API Data Collector
+# MiamScrap !
 
 Un petit script pour la collecte et l'organisation de données via API REST.
 ![plot](./readme/plot.png)
